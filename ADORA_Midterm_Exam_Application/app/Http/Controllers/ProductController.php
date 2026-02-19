@@ -6,8 +6,8 @@ use Illuminate\Http\Request;
 
 class ProductController extends Controller
 {
-    public function products() {
-        $products =[
+    public function books() {
+        $mangas = [
             'Death Note',
             'Jujutsu Kaisen',
             'Bleach',
@@ -15,6 +15,6 @@ class ProductController extends Controller
             'Gurren Lagann'    
         ];
 
-        return view('book', ['products' => $products]);
+        return view('book', ['mangas' => $mangas]);
     }
 }
